@@ -21,11 +21,11 @@
   "author": "zackhng",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zackhng/dsh-chat-scratchpad.git"
+    "url": "git+https://github.com/mad-rat-lab/dsh-chat-scratchpad.git"
   },
-  "homepage": "https://github.com/zackhng/dsh-chat-scratchpad#readme",
+  "homepage": "https://github.com/mad-rat-lab/dsh-chat-scratchpad#readme",
   "bugs": {
-    "url": "https://github.com/zackhng/dsh-chat-scratchpad/issues"
+    "url": "https://github.com/mad-rat-lab/dsh-chat-scratchpad/issues"
   },
   "keywords": [
     "dsh-plugin",
