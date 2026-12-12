@@ -1,0 +1,5 @@
+- insert:
+    - id: scratchpad
+      name: dsh-chat-scratchpad
+      config:
+        folder: .scratch    # created inside the chat's workspace
